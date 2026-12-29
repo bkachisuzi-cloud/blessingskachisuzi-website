@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The official poetry portfolio of Blessings Kachisuzi, Malawian spoken-word poet and creative writer.">
+<meta name="theme-color" content="#111111">
+<title>Blessings Kachisuzi | The Voice</title>
+
+<style>
+:root {
+  --gold: #c9a45c;
+  --dark: #111111;
+  --cream: #f6f3ec;
+  --muted: #aaa69d;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--dark);
+  color: var(--cream);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+}
+a { color: inherit; text-decoration: none; }
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid #333;
+  position: sticky;
+  top: 0;
+  background: #111111f5;
+  z-index: 10;
+}
+.logo {
+  color: var(--gold);
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.navlinks {
+  display: flex;
+  gap: 22px;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+.navlinks a:hover { color: var(--gold); }
+.hero {
+  min-height: 570px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 90px 9%;
+  background: linear-gradient(120deg,#111 55%,#292218);
+}
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font: 12px Arial, sans-serif;
+  margin-bottom: 24px;
+}
+h1 {
+  font-size: clamp(43px, 9vw, 83px);
+  line-height: 1.05;
+  max-width: 850px;
+  margin-bottom: 25px;
+}
+h1 span { color: var(--gold); }
+.hero p {
+  color: #c5c0b6;
+  max-width: 550px;
+  font: 16px/1.9 Arial, sans-serif;
+}
+.btn {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 12px 25px;
+  margin-top: 32px;
+  font: 12px Arial, sans-serif;
+  letter-spacing: 1px;
+}
+.btn:hover {
+  background: var(--gold);
+  color: #111;
+}
+section { padding: 85px 9%; }
+.section-label {
+  color: var(--gold);
+  font: 11px Arial, sans-serif;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+h2 {
+  font-size: clamp(30px, 5vw, 44px);
+  margin-bottom: 25px;
+  line-height: 1.2;
+}
+.about {
+  background: var(--cream);
+  color: #222;
+}
+.about p {
+  max-width: 760px;
+  font: 16px/2 Arial, sans-serif;
+  color: #555;
+}
+.poetry { background: #191919; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+  margin-top: 35px;
+}
+.card {
+  border: 1px solid #38342e;
+  padding: 27px;
+  min-height: 160px;
+  transition: .3s;
+}
+.card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+.card h3 {
+  color: var(--gold);
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+.card p {
+  color: #aaa;
+  font: 13px/1.8 Arial, sans-serif;
+}
+.album {
+  background: #252016;
+  text-align: center;
+}
+.album-box {
+  max-width: 650px;
+  margin: 35px auto 0;
+  padding: 45px 25px;
+  border: 1px solid #8e7445;
+  background: linear-gradient(145deg,#312818,#15130f);
+}
+.album-box h3 {
+  color: var(--gold);
+  font-size: clamp(29px,6vw,48px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+.album-box p {
+  color: #d0c9bb;
+  font: 14px/1.9 Arial, sans-serif;
+}
+.services { background: var(--cream); color: #222; }
+.services .card {
+  border-color: #ddd6c8;
+}
+.services .card p { color: #666; }
+.contact {
+  text-align: center;
+  background: #141414;
+}
+.contact p {
+  color: #aaa;
+  font: 15px/1.9 Arial, sans-serif;
+}
+.email {
+  display: inline-block;
+  color: var(--gold);
+  margin-top: 22px;
+  font: 16px Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+footer {
+  border-top: 1px solid #333;
+  padding: 28px 7%;
+  text-align: center;
+  color: #888;
+  font: 12px Arial, sans-serif;
+}
+footer span { color: var(--gold); }
+
+@media(max-width:600px) {
+  nav { padding: 17px 5%; }
+  .navlinks { gap: 10px; font-size: 10px; }
+  .logo { font-size: 13px; letter-spacing: 1px; }
+  section { padding: 65px 7%; }
+  .hero { min-height: 520px; padding: 75px 7%; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home" class="logo">BK.</a>
+  <div class="navlinks">
+    <a href="#about">ABOUT</a>
+    <a href="#poetry">POETRY</a>
+    <a href="#album">ALBUM</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="eyebrow">THE VOICE OF BLESSINGS KACHISUZI</div>
+  <h1>WORDS THAT <span>SPEAK.</span><br>ART THAT INSPIRES.</h1>
+  <p>
+    Spoken word. Creative writing. Social impact.
+    Giving words a voice and giving stories a purpose.
+    Rooted in Malawi, reaching the world.
+  </p>
+  <div>
+    <a class="btn" href="#poetry">EXPLORE MY WORLD →</a>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="section-label">THE PERSON BEHIND THE WORDS</div>
+  <h2>About the Poet</h2>
+  <p>
+    Blessings Kachisuzi is a Malawian spoken-word poet and
+    creative writer working in Chichewa and English.
+    Through poetry, he explores human experiences, social
+    realities, hope, identity, family, faith and the world
+    around us.
+    <br><br>
+    His creative vision is to use language as a bridge
+    between people, to challenge minds, inspire hearts and
+    give a voice to stories that deserve to be heard.
+    <br><br>
+    His work is rooted in Malawian culture while speaking
+    to audiences beyond borders.
+  </p>
+</section>
+
+<section class="poetry" id="poetry">
+  <div class="section-label">WORDS WITH PURPOSE</div>
+  <h2>My Poetry Collection</h2>
+  <p style="color:#aaa;font:14px Arial,sans-serif">
+    Every poem carries a story. Every story carries a message.
+  </p>
+
+  <div class="cards">
+    <article class="card">
+      <h3>Pamene Mvula Sibwera</h3>
+      <p>A reflection on drought, climate change, hunger and hope.</p>
+    </article>
+    <article class="card">
+      <h3>Mwana Amene Anasiyidwa</h3>
+      <p>A voice for vulnerable children and the importance of education.</p>
+    </article>
+    <article class="card">
+      <h3>Nkhanza</h3>
+      <p>A powerful message against abuse and injustice.</p>
+    </article>
+    <article class="card">
+      <h3>Dear Throne</h3>
+      <p>A reflection on leadership, corruption and social responsibility.</p>
+    </article>
+    <article class="card">
+      <h3>Mai Inu Ndinu Moyo</h3>
+      <p>A tribute to motherhood, sacrifice and unconditional care.</p>
+    </article>
+    <article class="card">
+      <h3>Dzuka Wachinyamata</h3>
+      <p>A call to young people to rise and embrace their potential.</p>
+    </article>
+  </div>
+</section>
+
+<section class="album" id="album">
+  <div class="section-label">A COLLECTION OF VOICES AND STORIES</div>
+  <h2>My Poetry Album</h2>
+  <div class="album-box">
+    <div class="eyebrow">THE POETRY PROJECT</div>
+    <h3>LIWU LACHIYEMBEKEZO</h3>
+    <p>
+      A collection of 15 spoken-word pieces exploring
+      hope, faith, struggle, family, youth, social issues
+      and the human experience.
+    </p>
+    <p style="margin-top:20px;color:#c9a45c">
+      THE VOICE OF HOPE.
+    </p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-label">LET US CREATE SOMETHING MEANINGFUL</div>
+  <h2>Creative Services</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Poetry Writing</h3>
+      <p>Original Chichewa and English poetry for meaningful projects.</p>
+    </article>
+    <article class="card">
+      <h3>Brand Advertising</h3>
+      <p>Creative spoken-word concepts and poetry for brand campaigns.</p>
+    </article>
+    <article class="card">
+      <h3>Collaborations</h3>
+      <p>Creative partnerships, spoken-word features and artistic projects.</p>
+    </article>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label">LET THE WORDS CONNECT US</div>
+  <h2>Work With Me</h2>
+  <p>
+    For poetry commissions, advertising, creative
+    collaborations and professional enquiries,
+    get in touch.
+  </p>
+  <a class="email" href="mailto:bkachisuzi@gmail.com">
+    bkachisuzi@gmail.com
+  </a>
+  <br>
+  <a class="btn" href="mailto:bkachisuzi@gmail.com">
+    SEND AN ENQUIRY →
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 <span>BLESSINGS KACHISUZI</span></p>
+  <p>WORDS THAT SPEAK. ART THAT INSPIRES.</p>
+  <p>CHICHEWA | ENGLISH | MALAWI</p>
+</footer>
+
+</body>
+</html>
