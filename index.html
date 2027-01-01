@@ -3,304 +3,386 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Blessings Kachisuzi | Official Website</title>
-<meta name="description" content="Official website of Blessings Kachisuzi, Malawian Chichewa and English spoken-word poet, creative writer and storyteller.">
+<meta name="description" content="Discover Blessings Kachisuzi, Malawian Chichewa and English spoken-word poet, creative writer and storyteller. Explore poetry, albums, creative services and opportunities.">
 <meta name="keywords" content="Blessings Kachisuzi, Malawi poet, Chichewa poetry, spoken word, creative writing, poetry Malawi">
 <meta name="author" content="Blessings Kachisuzi">
 <meta name="theme-color" content="#0b0b0b">
-<meta name="google-site-verification" content="ZK1CFhVGa4J-gwS-ha_WZgJonVmVAG-_FDi3v_LqcKM" />
+<meta name="google-site-verification" content="ZK1CFhVGa4J-gwS-ha_WZgJonVmVAG-_FDi3v_LqcKM">
 
 <meta property="og:title" content="Blessings Kachisuzi | Words That Speak">
-<meta property="og:description" content="Words That Speak. Art That Inspires. Spoken Word, Creative Writing and Social Impact.">
+<meta property="og:description" content="Words That Speak. Art That Inspires.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bkachisuzi-cloud.github.io/blessingskachisuzi-website/">
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+:root {
+ --gold:#d6b36a;
+ --dark:#090909;
+ --panel:#171717;
+ --muted:#aaa;
+ --border:#292929;
 }
 
-:root {
-  --gold: #d6b36a;
-  --dark: #0b0b0b;
-  --panel: #171717;
-  --muted: #b5b5b5;
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: var(--dark);
-  color: #eee;
-  line-height: 1.7;
+ background:var(--dark);
+ color:#eee;
+ font-family:Arial,sans-serif;
+ line-height:1.7;
 }
 
+a {transition:.25s;}
+
 header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(10,10,10,.97);
-  border-bottom: 1px solid #292929;
-  padding: 17px 6%;
+ position:sticky;
+ top:0;
+ z-index:1000;
+ background:rgba(9,9,9,.97);
+ border-bottom:1px solid var(--border);
+ backdrop-filter:blur(15px);
 }
 
 .nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
+ max-width:1250px;
+ margin:auto;
+ padding:12px 5%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
 }
 
 .logo {
-  color: var(--gold);
-  font-size: 18px;
-  font-weight: bold;
-  letter-spacing: 2px;
+ color:var(--gold);
+ font-size:15px;
+ font-weight:900;
+ letter-spacing:1.5px;
+ white-space:nowrap;
+ text-decoration:none;
 }
 
 .navlinks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
+ display:flex;
+ align-items:center;
+ gap:20px;
+ overflow-x:auto;
+ white-space:nowrap;
+ scrollbar-width:none;
 }
+
+.navlinks::-webkit-scrollbar {display:none;}
 
 .navlinks a {
-  color: white;
-  text-decoration: none;
-  font-size: 12px;
+ color:#ddd;
+ text-decoration:none;
+ font-size:11px;
+ font-weight:bold;
+ letter-spacing:.5px;
 }
 
-.navlinks a:hover {
-  color: var(--gold);
-}
+.navlinks a:hover {color:var(--gold);}
 
 .hero {
-  min-height: 570px;
-  padding: 100px 8%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  background: linear-gradient(110deg,#080808,#17130b,#080808);
+ min-height:570px;
+ padding:100px 8%;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ background:
+ radial-gradient(ellipse at 80% 20%,#302515 0%,transparent 45%),
+ linear-gradient(120deg,#080808,#17130b,#080808);
 }
 
 .hero small {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-weight: bold;
+ color:var(--gold);
+ letter-spacing:4px;
+ font-weight:bold;
 }
 
 .hero h1 {
-  font-size: clamp(40px,8vw,76px);
-  line-height: 1.12;
-  margin: 20px 0;
+ font-size:clamp(40px,8vw,78px);
+ line-height:1.12;
+ margin:22px 0;
+ letter-spacing:-2px;
 }
 
-.hero h1 span {
-  color: var(--gold);
-}
+.hero h1 span {color:var(--gold);}
 
 .hero p {
-  max-width: 650px;
-  color: #ccc;
-  font-size: 17px;
+ max-width:650px;
+ color:#ccc;
+ font-size:17px;
 }
 
 section {
-  padding: 75px 8%;
-  scroll-margin-top: 80px;
+ padding:75px 8%;
+ max-width:1500px;
+ margin:auto;
+ scroll-margin-top:65px;
 }
 
 .section-title {
-  color: var(--gold);
-  font-size: 30px;
-  margin-bottom: 25px;
+ color:var(--gold);
+ font-size:clamp(23px,4vw,32px);
+ letter-spacing:1px;
+ margin-bottom:20px;
 }
 
 .section-intro {
-  color: var(--muted);
-  max-width: 750px;
-  margin-bottom: 30px;
+ color:var(--muted);
+ max-width:750px;
+ margin-bottom:30px;
 }
 
-.panel, .card {
-  background: var(--panel);
-  padding: 25px;
-  border: 1px solid #292929;
-  border-radius: 7px;
+.panel,.card,.platform-card {
+ background:var(--panel);
+ border:1px solid var(--border);
+ border-radius:9px;
+ padding:25px;
 }
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 20px;
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;
 }
 
-.card h3 {
-  color: var(--gold);
-  margin-bottom: 10px;
+.card h3,.platform-card h3 {
+ color:var(--gold);
+ margin-bottom:10px;
 }
 
-.card p {
-  color: #c3c3c3;
+.card p,.platform-card p {color:#c3c3c3;}
+
+.card {
+ transition:transform .25s,border-color .25s;
 }
 
-.gold {
-  color: var(--gold);
+.card:hover {
+ transform:translateY(-4px);
+ border-color:#806b3d;
 }
 
-.btn, .btn-outline {
-  display: inline-block;
-  padding: 11px 20px;
-  margin: 10px 7px 0 0;
-  text-decoration: none;
-  border-radius: 4px;
-  font-weight: bold;
+.gold {color:var(--gold);}
+
+.btn,.btn-outline {
+ display:inline-block;
+ padding:11px 19px;
+ margin:10px 7px 0 0;
+ text-decoration:none;
+ border-radius:5px;
+ font-weight:bold;
+ font-size:12px;
+ letter-spacing:.5px;
 }
 
 .btn {
-  background: var(--gold);
-  color: #111;
+ background:var(--gold);
+ color:#111;
 }
 
 .btn-outline {
-  color: var(--gold);
-  border: 1px solid var(--gold);
+ color:var(--gold);
+ border:1px solid var(--gold);
 }
 
 .btn:hover {
-  background: white;
+ background:#fff;
+ color:#111;
 }
 
 .btn-outline:hover {
-  background: var(--gold);
-  color: #111;
+ background:var(--gold);
+ color:#111;
 }
 
 .poem-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
-  gap: 12px;
-  list-style: none;
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:12px;
+ list-style:none;
 }
 
 .poem-list li {
-  background: var(--panel);
-  border: 1px solid #292929;
-  padding: 13px;
-  border-radius: 4px;
+ background:var(--panel);
+ border:1px solid var(--border);
+ padding:13px;
+ border-radius:5px;
 }
 
-.poem-list li::before {
-  content: "✦ ";
-  color: var(--gold);
+.poem-list li:before {
+ content:"✦ ";
+ color:var(--gold);
 }
 
 .album-box {
-  background: linear-gradient(135deg,#292315,#111);
-  border: 1px solid #66522d;
-  padding: 35px;
-  border-radius: 8px;
+ background:linear-gradient(135deg,#292315,#111);
+ border:1px solid #66522d;
+ padding:35px;
+ border-radius:10px;
 }
 
 .album-box h3 {
-  font-size: clamp(25px,5vw,38px);
-  color: var(--gold);
-  margin: 12px 0;
+ font-size:clamp(26px,5vw,40px);
+ color:var(--gold);
+ margin:12px 0;
 }
 
 .social-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 20px;
+ display:flex;
+ flex-wrap:wrap;
+ gap:10px;
+ margin-top:20px;
 }
 
 .social-links a {
-  text-decoration: none;
-  color: white;
-  border: 1px solid #555;
-  padding: 10px 16px;
-  border-radius: 5px;
+ text-decoration:none;
+ color:white;
+ border:1px solid #555;
+ padding:9px 15px;
+ border-radius:5px;
+ font-size:13px;
 }
 
 .social-links a:hover {
-  color: var(--gold);
-  border-color: var(--gold);
+ color:var(--gold);
+ border-color:var(--gold);
+}
+
+/* MONETIZATION */
+
+.monetization {
+ background:linear-gradient(145deg,#17130d,#101010);
+ border:1px solid #55452a;
+ padding:27px;
+ border-radius:9px;
+}
+
+.monetization h3 {
+ color:var(--gold);
+ font-size:19px;
+ margin-bottom:12px;
+}
+
+.monetization p {
+ color:#ccc;
+ margin-bottom:12px;
+}
+
+.tag {
+ display:inline-block;
+ color:var(--gold);
+ border:1px solid #65522d;
+ padding:4px 9px;
+ font-size:10px;
+ letter-spacing:1px;
+ border-radius:20px;
+ margin-bottom:12px;
+}
+
+.store-item {
+ background:#111;
+ border:1px solid #343434;
+ border-radius:8px;
+ padding:20px;
+}
+
+.store-item h3 {
+ color:var(--gold);
+ margin-bottom:8px;
+}
+
+.store-item p {color:#bbb;}
+
+.platform-note {
+ color:var(--muted);
+ font-size:12px;
+ margin-top:22px;
+}
+
+.statement {
+ color:var(--gold);
+ font-size:18px;
+ font-style:italic;
 }
 
 .contact a:not(.btn):not(.btn-outline) {
-  color: var(--gold);
-}
-
-/* POETRY PLATFORM */
-.platform-card {
-  background: linear-gradient(145deg,#1c1c1c,#101010);
-  border: 1px solid #66522d;
-  padding: 28px;
-  border-radius: 8px;
-}
-
-.platform-card h3 {
-  color: var(--gold);
-  margin-bottom: 12px;
-}
-
-.platform-card p {
-  color: #ccc;
-  margin-bottom: 12px;
-}
-
-.platform-card .btn,
-.platform-card .btn-outline {
-  margin-top: 15px;
-}
-
-.platform-note {
-  color: var(--muted);
-  font-size: 13px;
-  margin-top: 25px;
+ color:var(--gold);
 }
 
 footer {
-  text-align: center;
-  padding: 35px 15px;
-  background: #050505;
-  border-top: 1px solid #292929;
-  color: #999;
+ text-align:center;
+ padding:38px 15px;
+ background:#050505;
+ border-top:1px solid var(--border);
+ color:#999;
+ font-size:12px;
 }
 
 footer strong {
-  color: var(--gold);
+ color:var(--gold);
+ letter-spacing:2px;
 }
 
-@media(max-width:650px) {
-  header {
-    padding: 15px 5%;
-  }
-
-  .nav {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .navlinks {
-    gap: 12px;
-  }
-
-  section {
-    padding: 55px 6%;
-  }
-
-  .hero {
-    min-height: 480px;
-    padding: 75px 6%;
-  }
+.back-top {
+ position:fixed;
+ right:17px;
+ bottom:20px;
+ background:var(--gold);
+ color:#111;
+ text-decoration:none;
+ padding:10px 14px;
+ border-radius:50%;
+ font-weight:bold;
+ z-index:500;
 }
+
+@media(max-width:700px) {
+ .nav {
+  display:block;
+  padding:10px 5%;
+ }
+
+ .logo {
+  display:block;
+  font-size:13px;
+  margin-bottom:8px;
+ }
+
+ .navlinks {
+  width:100%;
+  gap:17px;
+  padding:3px 0;
+  scrollbar-width:none;
+ }
+
+ .navlinks a {font-size:10px;}
+
+ .hero {
+  min-height:460px;
+  padding:75px 6%;
+ }
+
+ .hero h1 {letter-spacing:-1px;}
+
+ .hero p {font-size:15px;}
+
+ section {padding:50px 6%;}
+
+ .panel,.card,.platform-card {padding:20px;}
+
+ .social-links {gap:8px;}
+}
+
 </style>
 </head>
 
@@ -308,342 +390,430 @@ footer strong {
 
 <header>
 <nav class="nav">
-  <div class="logo">BLESSINGS KACHISUZI</div>
-  <div class="navlinks">
-    <a href="#home">HOME</a>
-    <a href="#about">ABOUT</a>
-    <a href="#vision">VISION</a>
-    <a href="#works">POETRY</a>
-    <a href="album.html">ALBUM</a>
-    <a href="#services">SERVICES</a>
-    <a href="#platform">POETRY PLATFORM</a>
-    <a href="#contact">CONTACT</a>
-  </div>
+<a class="logo" href="#home">BLESSINGS KACHISUZI</a>
+
+<div class="navlinks">
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#works">POETRY</a>
+<a href="album.html">ALBUM</a>
+<a href="#services">SERVICES</a>
+<a href="#platform">PLATFORM</a>
+<a href="#monetization">EARN</a>
+<a href="#contact">CONTACT</a>
+</div>
 </nav>
 </header>
 
 <main>
 
 <section class="hero" id="home">
-  <small>THE VOICE OF BLESSINGS KACHISUZI</small>
-  <h1>WORDS THAT SPEAK.<br><span>ART THAT INSPIRES.</span></h1>
-  <p>
-    Spoken Word Poet | Creative Writer | Storyteller.
-    Transforming thoughts, experiences and everyday realities
-    into meaningful artistic expressions.
-  </p>
+<small>THE VOICE OF BLESSINGS KACHISUZI</small>
 
-  <div>
-    <a href="#works" class="btn">EXPLORE MY POETRY</a>
-    <a href="album.html" class="btn-outline">MY ALBUM</a>
-  </div>
+<h1>WORDS THAT SPEAK.<br>
+<span>ART THAT INSPIRES.</span></h1>
 
-  <div class="social-links">
-    <a href="https://www.facebook.com/share/1K7odDSerp/" target="_blank" rel="noopener">Facebook</a>
-    <a href="https://youtube.com/@blessingskachisuzi-p7v" target="_blank" rel="noopener">YouTube</a>
-    <a href="https://www.tiktok.com/@blessings.kachisu" target="_blank" rel="noopener">TikTok</a>
-  </div>
+<p>
+Spoken Word Poet | Creative Writer | Storyteller.
+Transforming thoughts, experiences and everyday realities
+into meaningful artistic expressions.
+</p>
+
+<div>
+<a href="#works" class="btn">EXPLORE MY POETRY</a>
+<a href="album.html" class="btn-outline">MY ALBUM</a>
+</div>
+
+<div class="social-links">
+<a href="https://www.facebook.com/share/1K7odDSerp/" target="_blank" rel="noopener">Facebook</a>
+<a href="https://youtube.com/@blessingskachisuzi-p7v" target="_blank" rel="noopener">YouTube</a>
+<a href="https://www.tiktok.com/@blessings.kachisu" target="_blank" rel="noopener">TikTok</a>
+</div>
 </section>
 
 <section id="about">
-  <h2 class="section-title">ABOUT THE POET</h2>
-  <div class="panel">
-    <p>
-      My name is <strong class="gold">Blessings Kachisuzi</strong>.
-      I am a Malawian spoken-word poet and creative writer
-      passionate about transforming thoughts, experiences and
-      everyday realities into meaningful artistic expressions.
-    </p>
-    <br>
-    <p>
-      Through poetry, I explore humanity, love, injustice,
-      spirituality, cultural identity, social challenges and hope.
-      I use words to tell stories, inspire conversations and
-      communicate messages that deserve to be heard.
-    </p>
-    <br>
-    <p>
-      I create in both Chichewa and English, using language
-      as a bridge between artistic expression and real-life experiences.
-    </p>
-  </div>
+<h2 class="section-title">ABOUT THE POET</h2>
+
+<div class="panel">
+<p>
+My name is <strong class="gold">Blessings Kachisuzi</strong>.
+I am a Malawian spoken-word poet and creative writer
+passionate about transforming thoughts, experiences and
+everyday realities into meaningful artistic expressions.
+</p><br>
+
+<p>
+Through poetry, I explore humanity, love, injustice,
+spirituality, cultural identity, social challenges and hope.
+I use words to tell stories, inspire conversations and
+communicate messages that deserve to be heard.
+</p><br>
+
+<p>
+I create in both Chichewa and English, using language
+as a bridge between artistic expression and real-life experiences.
+</p>
+</div>
 </section>
 
 <section id="vision">
-  <h2 class="section-title">VISION & MISSION</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>My Vision</h3>
-      <p>
-        To become a recognised spoken-word artist whose work
-        reaches diverse audiences and contributes to meaningful
-        artistic, cultural and social development.
-      </p>
-    </div>
-    <div class="card">
-      <h3>My Mission</h3>
-      <p>
-        To use spoken-word poetry and creative writing to tell
-        important stories, amplify voices and inspire positive change.
-      </p>
-    </div>
-  </div>
+<h2 class="section-title">VISION & MISSION</h2>
+
+<div class="grid">
+<div class="card">
+<h3>My Vision</h3>
+<p>
+To become a recognised spoken-word artist whose work
+reaches diverse audiences and contributes to meaningful
+artistic, cultural and social development.
+</p>
+</div>
+
+<div class="card">
+<h3>My Mission</h3>
+<p>
+To use spoken-word poetry and creative writing to tell
+important stories, amplify voices and inspire positive change.
+</p>
+</div>
+</div>
 </section>
 
 <section id="works">
-  <h2 class="section-title">SELECTED POETRY COLLECTION</h2>
-  <p class="section-intro">
-    Explore selected works from my Chichewa and English poetry collection.
-  </p>
-  <ul class="poem-list">
-    <li>Dzuka Wachinyamata</li>
-    <li>Pamene Mvula Sibwera</li>
-    <li>Pamene Ndili Ndiwe</li>
-    <li>Mwana Amene Anasiyidwa</li>
-    <li>Mai Inu Ndinu Moyo</li>
-    <li>Nkhanza</li>
-    <li>Kuli Dziko Labwino</li>
-    <li>Dear Throne</li>
-    <li>Ziyankhulo Zilipo Zochuluka</li>
-    <li>Ine ndi Imfa</li>
-    <li>Munda wa Maluwa</li>
-    <li>NDIDALAKWANJI?</li>
-    <li>NDIDZAKHALABE NDANI?</li>
-    <li>TIKAMALIZA KUKHALA</li>
-  </ul>
+<h2 class="section-title">SELECTED POETRY COLLECTION</h2>
+<p class="section-intro">
+Explore selected works from my Chichewa and English poetry collection.
+</p>
+
+<ul class="poem-list">
+<li>Dzuka Wachinyamata</li>
+<li>Pamene Mvula Sibwera</li>
+<li>Pamene Ndili Ndiwe</li>
+<li>Mwana Amene Anasiyidwa</li>
+<li>Mai Inu Ndinu Moyo</li>
+<li>Nkhanza</li>
+<li>Kuli Dziko Labwino</li>
+<li>Dear Throne</li>
+<li>Ziyankhulo Zilipo Zochuluka</li>
+<li>Ine ndi Imfa</li>
+<li>Munda wa Maluwa</li>
+<li>NDIDALAKWANJI?</li>
+<li>NDIDZAKHALABE NDANI?</li>
+<li>TIKAMALIZA KUKHALA</li>
+</ul>
 </section>
 
 <section id="album">
-  <div class="album-box">
-    <p class="gold">FEATURED SPOKEN-WORD ALBUM</p>
-    <h3>LIWU LACHIYEMBEZO</h3>
-    <p>
-      A collection of spoken-word pieces exploring hope,
-      hardship, faith, family, youth, social challenges,
-      humanity and the realities of life.
-    </p>
-    <a href="album.html" class="btn">EXPLORE THE ALBUM</a>
-  </div>
+<div class="album-box">
+<p class="gold">FEATURED SPOKEN-WORD ALBUM</p>
+<h3>LIWU LACHIYEMBEKEZO</h3>
+<p>
+A collection of spoken-word pieces exploring hope,
+hardship, faith, family, youth, social challenges,
+humanity and the realities of life.
+</p>
+<a href="album.html" class="btn">EXPLORE THE ALBUM</a>
+</div>
 </section>
 
 <section id="themes">
-  <h2 class="section-title">ARTISTIC THEMES</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Social Awareness</h3>
-      <p>Exploring injustice and challenges affecting society.</p>
-    </div>
-    <div class="card">
-      <h3>Humanity</h3>
-      <p>Reflecting on life, relationships, suffering and hope.</p>
-    </div>
-    <div class="card">
-      <h3>Love & Relationships</h3>
-      <p>Expressing human connection and personal experiences.</p>
-    </div>
-    <div class="card">
-      <h3>Faith & Spirituality</h3>
-      <p>Reflecting on faith, purpose and human existence.</p>
-    </div>
-    <div class="card">
-      <h3>Youth Empowerment</h3>
-      <p>Encouraging young people to recognise their potential.</p>
-    </div>
-    <div class="card">
-      <h3>National Development</h3>
-      <p>Exploring Malawi, leadership, citizenship and unity.</p>
-    </div>
-    <div class="card">
-      <h3>Cultural Identity</h3>
-      <p>Celebrating Chichewa and cultural storytelling.</p>
-    </div>
-  </div>
+<h2 class="section-title">ARTISTIC THEMES</h2>
+
+<div class="grid">
+<div class="card"><h3>Social Awareness</h3><p>Exploring injustice and challenges affecting society.</p></div>
+<div class="card"><h3>Humanity</h3><p>Reflecting on life, relationships, suffering and hope.</p></div>
+<div class="card"><h3>Love & Relationships</h3><p>Expressing human connection and personal experiences.</p></div>
+<div class="card"><h3>Faith & Spirituality</h3><p>Reflecting on faith, purpose and human existence.</p></div>
+<div class="card"><h3>Youth Empowerment</h3><p>Encouraging young people to recognise their potential.</p></div>
+<div class="card"><h3>National Development</h3><p>Exploring Malawi, leadership, citizenship and unity.</p></div>
+<div class="card"><h3>Cultural Identity</h3><p>Celebrating Chichewa and cultural storytelling.</p></div>
+</div>
 </section>
 
 <section id="services">
-  <h2 class="section-title">CREATIVE SERVICES</h2>
-  <p class="section-intro">
-    Poetry can become part of communication, marketing,
-    education and community engagement.
-  </p>
-  <div class="grid">
-    <div class="card">
-      <h3>Spoken-Word Performances</h3>
-      <p>Original poetry for events and artistic programmes.</p>
-    </div>
-    <div class="card">
-      <h3>Advertising Poetry</h3>
-      <p>Creative poetry and storytelling for businesses and brands.</p>
-    </div>
-    <div class="card">
-      <h3>Social Awareness Campaigns</h3>
-      <p>Poetry communicating important social messages.</p>
-    </div>
-    <div class="card">
-      <h3>Commissioned Writing</h3>
-      <p>Original creative writing for individuals and organisations.</p>
-    </div>
-    <div class="card">
-      <h3>Educational Projects</h3>
-      <p>Creative content for education and community development.</p>
-    </div>
-    <div class="card">
-      <h3>Media & Entertainment</h3>
-      <p>Creative poetry for radio, television and media projects.</p>
-    </div>
-  </div>
+<h2 class="section-title">CREATIVE SERVICES</h2>
+<p class="section-intro">
+Poetry can become part of communication, marketing,
+education and community engagement.
+</p>
+
+<div class="grid">
+<div class="card"><h3>Spoken-Word Performances</h3><p>Original poetry for events and artistic programmes.</p></div>
+<div class="card"><h3>Advertising Poetry</h3><p>Creative poetry and storytelling for businesses and brands.</p></div>
+<div class="card"><h3>Social Awareness Campaigns</h3><p>Poetry communicating important social messages.</p></div>
+<div class="card"><h3>Commissioned Writing</h3><p>Original creative writing for individuals and organisations.</p></div>
+<div class="card"><h3>Educational Projects</h3><p>Creative content for education and community development.</p></div>
+<div class="card"><h3>Media & Entertainment</h3><p>Creative poetry for radio, television and media projects.</p></div>
+</div>
 </section>
 
 <section id="collaborations">
-  <h2 class="section-title">COLLABORATIONS</h2>
-  <div class="panel">
-    <p>
-      I welcome professional collaborations with NGOs,
-      development organisations, advertising agencies,
-      radio and television stations, schools, cultural
-      organisations, businesses and event organisers.
-    </p>
-    <br>
-    <p>
-      I am open to commissioned writing, creative partnerships,
-      performances, promotional campaigns and projects
-      that support artistic growth and meaningful communication.
-    </p>
-  </div>
+<h2 class="section-title">COLLABORATIONS</h2>
+
+<div class="panel">
+<p>
+I welcome professional collaborations with NGOs,
+development organisations, advertising agencies,
+radio and television stations, schools, cultural
+organisations, businesses and event organisers.
+</p><br>
+
+<p>
+I am open to commissioned writing, creative partnerships,
+performances, promotional campaigns and projects
+that support artistic growth and meaningful communication.
+</p>
+</div>
 </section>
 
-<!-- NEW POETRY PLATFORM SECTION -->
 <section id="platform">
-  <h2 class="section-title">POETRY PLATFORM</h2>
-  <p class="section-intro">
-    A space for creativity, expression and collaboration.
-    Share your poetry, discover creative opportunities
-    and connect with the voice of Blessings Kachisuzi.
-  </p>
+<h2 class="section-title">THE POETRY PLATFORM</h2>
+<p class="section-intro">
+A space for creativity, expression and collaboration.
+Share your poetry, discover creative opportunities
+and connect with the voice of Blessings Kachisuzi.
+</p>
 
-  <div class="grid">
+<div class="grid">
 
-    <div class="platform-card">
-      <h3>UPLOAD MY POETRY</h3>
-      <p>
-        Manage and upload your own poetry audio files
-        through your authorised website repository.
-      </p>
-      <a class="btn"
-         href="https://github.com/bkachisuzi-cloud/blessingskachisuzi-website/tree/main/audio"
-         target="_blank" rel="noopener">
-         UPLOAD MY POETRY
-      </a>
-    </div>
+<div class="platform-card">
+<h3>UPLOAD MY POETRY</h3>
+<p>
+Manage and upload your poetry audio files
+through your authorised website repository.
+</p>
+<a class="btn" href="https://github.com/bkachisuzi-cloud/blessingskachisuzi-website/tree/main/audio" target="_blank" rel="noopener">
+UPLOAD MY POETRY
+</a>
+</div>
 
-    <div class="platform-card">
-      <h3>SUBMIT YOUR POETRY</h3>
-      <p>
-        Are you a poet? Share your original poetry
-        in Chichewa, English or another language.
-        Send your poem for review and consideration.
-      </p>
-      <a class="btn"
-         href="https://wa.me/265887755648?text=Hello%20Blessings%20Kachisuzi.%20I%20would%20like%20to%20submit%20my%20original%20poem%20for%20review.%20My%20name%3A%20%5BYour%20name%5D.%20Poem%20title%3A%20%5BTitle%5D.%20Language%3A%20%5BLanguage%5D.%20I%20will%20send%20my%20poem%20or%20audio%20here."
-         target="_blank" rel="noopener">
-         SUBMIT YOUR POETRY
-      </a>
-    </div>
+<div class="platform-card">
+<h3>SUBMIT YOUR POETRY</h3>
+<p>
+Share your original poetry in Chichewa,
+English or another language for review.
+</p>
+<a class="btn" href="https://wa.me/265887755648?text=Hello%20Blessings.%20I%20would%20like%20to%20submit%20my%20original%20poem." target="_blank" rel="noopener">
+SUBMIT YOUR POETRY
+</a>
+</div>
 
-    <div class="platform-card">
-      <h3>BOOK BLESSINGS KACHISUZI</h3>
-      <p>
-        Request advertising poetry, custom poems,
-        spoken-word performances, event appearances
-        and creative writing services.
-      </p>
-      <a class="btn"
-         href="https://wa.me/265887755648?text=Hello%20Blessings%20Kachisuzi.%20I%20would%20like%20to%20make%20a%20booking%20enquiry.%20My%20name%3A%20%5BYour%20name%5D.%20Service%20required%3A%20%5BService%5D.%20Project%20details%3A%20%5BDetails%5D.%20Preferred%20date%3A%20%5BDate%5D."
-         target="_blank" rel="noopener">
-         BOOK BLESSINGS
-      </a>
-    </div>
+<div class="platform-card">
+<h3>BOOK BLESSINGS</h3>
+<p>
+Request advertising poetry, custom poems,
+spoken-word performances and creative writing.
+</p>
+<a class="btn" href="https://wa.me/265887755648?text=Hello%20Blessings.%20I%20would%20like%20to%20make%20a%20booking%20enquiry." target="_blank" rel="noopener">
+MAKE A BOOKING
+</a>
+</div>
 
-  </div>
+</div>
 
-  <p class="platform-note">
-    Poetry submissions are reviewed before any publication.
-    Please submit only work you own or have permission to share.
-    Submission does not guarantee publication.
-  </p>
+<p class="platform-note">
+Poetry submissions are reviewed before publication.
+Please submit only work you own or have permission to share.
+Submission does not guarantee publication.
+</p>
+</section>
+
+<!-- MONETIZATION CENTRE -->
+
+<section id="monetization">
+<h2 class="section-title">SUPPORT THE ART. EXPERIENCE THE WORDS.</h2>
+
+<p class="section-intro">
+Discover opportunities to collaborate, access creative
+publications and support the development of spoken-word poetry.
+</p>
+
+<div class="grid">
+
+<div class="monetization" id="advertising">
+<span class="tag">PARTNERSHIPS</span>
+<h3>ADVERTISING & SPONSORSHIPS</h3>
+
+<p>
+Bring your organisation, business or brand closer
+to audiences through the power of poetry and storytelling.
+</p>
+
+<p>
+Available opportunities include:
+</p>
+
+<ul>
+<li>Brand storytelling</li>
+<li>Sponsored poetry projects</li>
+<li>Advertising poems</li>
+<li>Campaign partnerships</li>
+<li>Creative media collaborations</li>
+</ul>
+
+<a class="btn" href="mailto:bkachisuzi@gmail.com?subject=Advertising%20and%20Sponsorship%20Enquiry">
+PARTNERSHIP ENQUIRY
+</a>
+</div>
+
+<div class="monetization" id="membership">
+<span class="tag">MEMBERSHIP</span>
+<h3>PREMIUM MEMBERSHIP</h3>
+
+<p>
+A proposed membership experience for readers
+and supporters who want to engage more deeply
+with poetry and creative content.
+</p>
+
+<p>Planned membership benefits:</p>
+
+<ul>
+<li>Exclusive poetry collections</li>
+<li>Special creative publications</li>
+<li>Early access to selected releases</li>
+<li>Member-only creative updates</li>
+<li>Special poetry experiences</li>
+</ul>
+
+<a class="btn" href="https://wa.me/265887755648?text=Hello%20Blessings.%20I%20am%20interested%20in%20Premium%20Membership.%20Please%20share%20the%20details.">
+MEMBERSHIP ENQUIRY
+</a>
+</div>
+
+<div class="monetization" id="store">
+<span class="tag">DIGITAL PUBLICATIONS</span>
+<h3>POETRY DIGITAL STORE</h3>
+
+<p>
+A creative marketplace for digital poetry
+and literary publications.
+</p>
+
+<div class="store-item">
+<h3>LIWU LACHIYEMBEKEZO</h3>
+<p>Spoken-word album and poetry collection.</p>
+<a class="btn-outline" href="album.html">EXPLORE ALBUM</a>
+</div>
+
+<div class="store-item" style="margin-top:12px">
+<h3>ORIGINAL POETRY COLLECTIONS</h3>
+<p>Future digital poetry publications and written collections.</p>
+<a class="btn-outline" href="mailto:bkachisuzi@gmail.com?subject=Poetry%20Digital%20Store%20Enquiry">
+PRODUCT ENQUIRY
+</a>
+</div>
+
+<p class="platform-note">
+Digital purchasing and downloads will be enabled
+when the store payment and delivery system is connected.
+</p>
+</div>
+
+<div class="monetization" id="support">
+<span class="tag">COMMUNITY SUPPORT</span>
+<h3>SUPPORT & DONATIONS</h3>
+
+<p>
+Your support helps sustain original poetry,
+creative publications, artistic projects
+and meaningful storytelling.
+</p>
+
+<p>
+Individuals, readers and organisations
+are welcome to support the development
+of independent spoken-word art.
+</p>
+
+<a class="btn" href="https://wa.me/265887755648?text=Hello%20Blessings.%20I%20would%20like%20information%20about%20supporting%20your%20creative%20work.">
+SUPPORT THIS ART
+</a>
+
+<p class="platform-note">
+Please contact the artist for verified contribution
+details. No payment is collected directly on this page.
+</p>
+</div>
+
+</div>
 </section>
 
 <section id="statement">
-  <h2 class="section-title">MY ARTISTIC STATEMENT</h2>
-  <div class="panel">
-    <p class="gold">
-      "I do not write merely to arrange words into beautiful sentences.
-      I write to communicate what people sometimes struggle to express,
-      question what society has normalised and give meaning to
-      experiences that deserve to be heard."
-    </p>
-    <br>
-    <p>
-      Through my poetry, I seek to turn thoughts into messages,
-      experiences into stories and words into meaningful artistic expressions.
-    </p>
-    <br>
-    <strong>
-      Poetry is not just an art form. It is a voice,
-      a responsibility and an opportunity to inspire change.
-    </strong>
-  </div>
+<h2 class="section-title">MY ARTISTIC STATEMENT</h2>
+
+<div class="panel">
+<p class="statement">
+"I do not write merely to arrange words into beautiful sentences.
+I write to communicate what people sometimes struggle to express,
+question what society has normalised and give meaning to
+experiences that deserve to be heard."
+</p><br>
+
+<p>
+Through my poetry, I seek to turn thoughts into messages,
+experiences into stories and words into meaningful artistic expressions.
+</p><br>
+
+<strong>
+Poetry is not just an art form. It is a voice,
+a responsibility and an opportunity to inspire change.
+</strong>
+</div>
 </section>
 
 <section id="contact">
-  <h2 class="section-title">CONTACT & PROFESSIONAL ENQUIRIES</h2>
-  <div class="panel contact">
-    <p><strong>Artist:</strong> Blessings Kachisuzi</p>
-    <p><strong>Profession:</strong> Spoken Word Poet | Creative Writer</p>
-    <p><strong>Location:</strong> Malawi</p>
-    <p><strong>Languages:</strong> Chichewa and English</p>
-    <p><strong>Phone / WhatsApp:</strong> +265 887 755 648</p>
-    <p>
-      <strong>Email:</strong>
-      <a href="mailto:bkachisuzi@gmail.com">bkachisuzi@gmail.com</a>
-    </p>
+<h2 class="section-title">CONTACT & PROFESSIONAL ENQUIRIES</h2>
 
-    <h3 class="gold" style="margin-top:25px">CONNECT WITH ME</h3>
-    <div class="social-links">
-      <a href="https://www.facebook.com/share/1K7odDSerp/" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://youtube.com/@blessingskachisuzi-p7v" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.tiktok.com/@blessings.kachisu" target="_blank" rel="noopener">TikTok</a>
-    </div>
+<div class="panel contact">
 
-    <h3 class="gold" style="margin-top:25px">PROFESSIONAL ENQUIRIES</h3>
-    <p>
-      For performances, commissioned poetry, advertising
-      partnerships, social awareness campaigns, media
-      appearances and creative collaborations, contact me.
-    </p>
+<p><strong>Artist:</strong> Blessings Kachisuzi</p>
+<p><strong>Profession:</strong> Spoken Word Poet | Creative Writer</p>
+<p><strong>Location:</strong> Malawi</p>
+<p><strong>Languages:</strong> Chichewa and English</p>
+<p><strong>Phone / WhatsApp:</strong> +265 887 755 648</p>
 
-    <a class="btn"
-       href="https://wa.me/265887755648?text=Hello%20Blessings%2C%20I%20am%20interested%20in%20your%20poetry%20services."
-       target="_blank" rel="noopener">CHAT ON WHATSAPP</a>
+<p>
+<strong>Email:</strong>
+<a href="mailto:bkachisuzi@gmail.com">bkachisuzi@gmail.com</a>
+</p>
 
-    <a class="btn-outline" href="tel:+265887755648">CALL ME</a>
+<h3 class="gold" style="margin-top:25px">CONNECT WITH ME</h3>
 
-    <a class="btn-outline"
-       href="mailto:bkachisuzi@gmail.com?subject=Professional%20Enquiry">
-       SEND EMAIL
-    </a>
-  </div>
+<div class="social-links">
+<a href="https://www.facebook.com/share/1K7odDSerp/" target="_blank" rel="noopener">Facebook</a>
+<a href="https://youtube.com/@blessingskachisuzi-p7v" target="_blank" rel="noopener">YouTube</a>
+<a href="https://www.tiktok.com/@blessings.kachisu" target="_blank" rel="noopener">TikTok</a>
+</div>
+
+<h3 class="gold" style="margin-top:25px">PROFESSIONAL ENQUIRIES</h3>
+
+<p>
+For performances, commissioned poetry, advertising
+partnerships, social awareness campaigns, media
+appearances and creative collaborations, contact me.
+</p>
+
+<a class="btn" href="https://wa.me/265887755648?text=Hello%20Blessings%2C%20I%20am%20interested%20in%20your%20poetry%20services." target="_blank" rel="noopener">CHAT ON WHATSAPP</a>
+
+<a class="btn-outline" href="tel:+265887755648">CALL ME</a>
+
+<a class="btn-outline" href="mailto:bkachisuzi@gmail.com?subject=Professional%20Enquiry">SEND EMAIL</a>
+
+</div>
 </section>
 
 </main>
 
 <footer>
-  <strong>BLESSINGS KACHISUZI</strong>
-  <p>WORDS THAT SPEAK. ART THAT INSPIRES.</p>
-  <p>SPOKEN WORD • CREATIVE WRITING • SOCIAL IMPACT</p>
-  <p>CHICHEWA | ENGLISH | MALAWI</p>
-  <p>© 2026 Blessings Kachisuzi. All rights reserved.</p>
+<strong>BLESSINGS KACHISUZI</strong>
+<p>WORDS THAT SPEAK. ART THAT INSPIRES.</p>
+<p>SPOKEN WORD • CREATIVE WRITING • SOCIAL IMPACT</p>
+<p>CHICHEWA | ENGLISH | MALAWI</p>
+<p>© 2027 Blessings Kachisuzi. All rights reserved.</p>
 </footer>
+
+<a href="#home" class="back-top" aria-label="Back to top">↑</a>
 
 </body>
 </html>
